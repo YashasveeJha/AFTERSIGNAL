@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="12" fill="#0d1017"/>
+  <rect x="1" y="1" width="62" height="62" rx="11" stroke="#f59e0b" stroke-width="2" fill="none"/>
+  <!-- Signal tower -->
+  <line x1="32" y1="48" x2="32" y2="20" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+  <line x1="32" y1="48" x2="22" y2="56" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+  <line x1="32" y1="48" x2="42" y2="56" stroke="#f59e0b" stroke-width="3" stroke-linecap="round"/>
+  <!-- Signal arcs -->
+  <path d="M24 28 A11 11 0 0 1 40 28" stroke="#f59e0b" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+  <path d="M18 22 A18 18 0 0 1 46 22" stroke="#f59e0b" stroke-width="2" stroke-linecap="round" fill="none" opacity="0.6"/>
+  <!-- SOS dot -->
+  <circle cx="32" cy="18" r="3" fill="#ef4444"/>
+</svg>
